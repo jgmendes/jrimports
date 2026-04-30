@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JR Imports - Smartphones Originais | São Francisco MG</title>
+    <meta name="description" content="JR Imports - Importadora de smartphones originais em São Francisco MG. Eletrônicos com nota fiscal, garantia e parcelamento em até 12x. Desde 2019.">
+    <link rel="icon" type="image/svg+xml" href="logos/jr-monogram-red.svg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ============ ICON SPRITES ============ -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+                <line x1="11" y1="18.5" x2="13" y2="18.5"/>
+                <line x1="10" y1="4.5" x2="14" y2="4.5" stroke-opacity="0.5"/>
+            </symbol>
+            <symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 12l2 2 4-4"/>
+            </symbol>
+            <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                <line x1="2" y1="10" x2="22" y2="10"/>
+                <line x1="6" y1="15" x2="9" y2="15"/>
+            </symbol>
+            <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 7h13v10H1z"/>
+                <path d="M14 10h5l3 4v3h-8z"/>
+                <circle cx="6" cy="18.5" r="2"/>
+                <circle cx="17.5" cy="18.5" r="2"/>
+            </symbol>
+            <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="11" width="16" height="10" rx="2"/>
+                <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+            </symbol>
+            <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="M21 21l-4.35-4.35"/>
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6L9 17l-5-5"/>
+            </symbol>
+            <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.96 11.96 0 0 0 5.71 1.448h.005c6.581 0 11.94-5.336 11.943-11.894 0-3.18-1.26-6.167-3.443-8.401"/>
+            </symbol>
+            <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </symbol>
+            <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+            </symbol>
+            <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l1.5-5h15L21 9"/>
+                <path d="M5 9v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9"/>
+                <path d="M3 9c0 1.66 1.34 3 3 3s3-1.34 3-3 1.34 3 3 3 3-1.34 3-3 1.34 3 3 3 3-1.34 3-3"/>
+                <path d="M9 21v-6h6v6"/>
+            </symbol>
+            <symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"/>
+                <rect x="14" y="3" width="7" height="7"/>
+                <rect x="3" y="14" width="7" height="7"/>
+                <line x1="14" y1="14" x2="17" y2="14"/>
+                <line x1="14" y1="17" x2="14" y2="20"/>
+                <line x1="20" y1="14" x2="20" y2="17"/>
+                <line x1="17" y1="20" x2="20" y2="20"/>
+                <line x1="17" y1="17" x2="20" y2="17"/>
+            </symbol>
+            <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="9" y1="13" x2="15" y2="13"/>
+                <line x1="9" y1="17" x2="15" y2="17"/>
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </symbol>
+            <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.5 6.6L12 16.5 5.9 20l1.5-6.6L2.2 8.9l6.9-.6z"/>
+            </symbol>
+            <!-- Smartphone illustration (large, used as product placeholder) -->
+            <symbol id="i-phone-illu" viewBox="0 0 100 180">
+                <defs>
+                    <linearGradient id="phoneGrad" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#dc2626" stop-opacity="0.30"/>
+                        <stop offset="100%" stop-color="#991b1b" stop-opacity="0.15"/>
+                    </linearGradient>
+                </defs>
+                <rect x="10" y="4" width="80" height="172" rx="14"
+                      fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+                <rect x="14" y="14" width="72" height="148" rx="6" fill="url(#phoneGrad)"/>
+                <line x1="42" y1="9" x2="58" y2="9" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="68" cy="9" r="1.2" fill="rgba(255,255,255,0.4)"/>
+                <circle cx="50" cy="170" r="1.5" fill="rgba(255,255,255,0.4)"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <img src="logos/jr-monogram-white.svg" alt="JR Imports" class="loader-logo">
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="logos/jr-wordmark-white.svg" alt="JR Imports" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#inicio" class="nav-link active">Início</a>
+                <a href="#categorias" class="nav-link">Categorias</a>
+                <a href="#loja" class="nav-link">Loja</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+            <a href="https://wa.me/5500000000000" class="btn btn-primary btn-header" target="_blank">
+                Fale Conosco
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-particles" id="particles"></div>
+        <img src="logos/jr-seal-red.svg" alt="" class="hero-seal" aria-hidden="true">
+        <div class="container">
+            <div class="hero-content" data-animate="fade-up">
+                <span class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Importadora de Eletrônicos · Desde 2019
+                </span>
+                <h1 class="hero-title">
+                    Tecnologia que
+                    <span class="text-gradient">você confia</span>
+                    <br>com o preço que você merece
+                </h1>
+                <p class="hero-description">JR Imports — importadora especializada em smartphones originais em São Francisco - MG. Eletrônicos com nota fiscal, garantia oficial e parcelamento em até 12x.</p>
+                <div class="hero-buttons">
+                    <a href="#loja" class="btn btn-primary btn-lg">
+                        <span>Ver Catálogo</span>
+                        <svg class="icon icon-sm"><use href="#i-arrow"/></svg>
+                    </a>
+                    <a href="#contato" class="btn btn-outline btn-lg">Fale Conosco</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marcas -->
+    <section class="brands">
+        <div class="brands-wrapper">
+            <div class="brands-track">
+                <span class="brand-item">Samsung</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Apple</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Motorola</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Xiaomi</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Realme</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">POCO</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Samsung</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Apple</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Motorola</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Xiaomi</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">Realme</span>
+                <span class="brand-dot"></span>
+                <span class="brand-item">POCO</span>
+                <span class="brand-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorias -->
+    <section class="section categorias" id="categorias">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">Categorias</span>
+                <h2 class="section-title">Encontre seu <span class="text-gradient">smartphone ideal</span></h2>
+                <p class="section-description">Navegue pelas categorias e descubra o modelo perfeito para você.</p>
+            </div>
+
+            <div class="categorias-grid">
+                <a href="#loja" class="cat-card cat-large" data-cat-filter="apple" data-animate="fade-up" data-delay="100">
+                    <div class="cat-bg"></div>
+                    <div class="cat-content">
+                        <span class="cat-tag">Premium</span>
+                        <h3 class="cat-title">Apple</h3>
+                        <p class="cat-desc">iPhone 15, 14, 13 e Pro Max</p>
+                        <span class="cat-arrow">
+                            <svg class="icon"><use href="#i-arrow"/></svg>
+                        </span>
+                    </div>
+                </a>
+
+                <a href="#loja" class="cat-card" data-cat-filter="samsung" data-animate="fade-up" data-delay="200">
+                    <div class="cat-bg"></div>
+                    <div class="cat-content">
+                        <span class="cat-tag">Top Vendas</span>
+                        <h3 class="cat-title">Samsung</h3>
+                        <p class="cat-desc">Galaxy S, A e Note</p>
+                        <span class="cat-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+
+                <a href="#loja" class="cat-card" data-cat-filter="motorola" data-animate="fade-up" data-delay="300">
+                    <div class="cat-bg"></div>
+                    <div class="cat-content">
+                        <span class="cat-tag">Custo-Benefício</span>
+                        <h3 class="cat-title">Motorola</h3>
+                        <p class="cat-desc">Edge, Moto G e Razr</p>
+                        <span class="cat-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+
+                <a href="#loja" class="cat-card" data-cat-filter="xiaomi" data-animate="fade-up" data-delay="400">
+                    <div class="cat-bg"></div>
+                    <div class="cat-content">
+                        <span class="cat-tag">Lançamentos</span>
+                        <h3 class="cat-title">Xiaomi</h3>
+                        <p class="cat-desc">Redmi, POCO e Mi</p>
+                        <span class="cat-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+
+                <a href="#loja" class="cat-card cat-feature cat-large" data-cat-filter="todos" data-animate="fade-up" data-delay="500">
+                    <div class="cat-bg cat-bg-red"></div>
+                    <div class="cat-content">
+                        <span class="cat-tag cat-tag-light">Catálogo Completo</span>
+                        <h3 class="cat-title">Todos os Modelos</h3>
+                        <p class="cat-desc">Veja tudo que está disponível</p>
+                        <span class="cat-arrow cat-arrow-light"><svg class="icon"><use href="#i-arrow"/></svg></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="section diferenciais">
+        <div class="container">
+            <div class="diferenciais-grid">
+                <div class="dif-card" data-animate="fade-up" data-delay="100">
+                    <div class="dif-icon"><svg class="icon"><use href="#i-shield-check"/></svg></div>
+                    <h3>Produtos Originais</h3>
+                    <p>Lacrados, com nota fiscal e garantia oficial do fabricante.</p>
+                </div>
+                <div class="dif-card" data-animate="fade-up" data-delay="200">
+                    <div class="dif-icon"><svg class="icon"><use href="#i-card"/></svg></div>
+                    <h3>Parcelamento</h3>
+                    <p>Até 12x no cartão. Desconto especial no PIX e Boleto.</p>
+                </div>
+                <div class="dif-card" data-animate="fade-up" data-delay="300">
+                    <div class="dif-icon"><svg class="icon"><use href="#i-truck"/></svg></div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Entregamos em São Francisco e região com agilidade.</p>
+                </div>
+                <div class="dif-card" data-animate="fade-up" data-delay="400">
+                    <div class="dif-icon"><svg class="icon"><use href="#i-lock"/></svg></div>
+                    <h3>Compra Segura</h3>
+                    <p>Pagamento protegido e suporte em todas as etapas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOJA -->
+    <section class="section loja" id="loja">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">Catálogo</span>
+                <h2 class="section-title">Nossos <span class="text-gradient">Smartphones</span></h2>
+                <p class="section-description">Confira todos os modelos disponíveis. Clique em qualquer celular para ver os detalhes e finalizar a compra.</p>
+            </div>
+
+            <div class="loja-controls" data-animate="fade-up">
+                <div class="loja-search">
+                    <span class="search-icon">
+                        <svg class="icon"><use href="#i-search"/></svg>
+                    </span>
+                    <input type="text" id="lojaSearch" placeholder="Buscar por modelo ou marca...">
+                </div>
+                <div class="loja-filters" id="lojaFilters">
+                    <button class="filter-btn active" data-filter="todos">Todos</button>
+                </div>
+            </div>
+
+            <div class="loja-grid" id="lojaGrid"></div>
+
+            <div class="loja-loading" id="lojaLoading">
+                <div class="loading-spinner"></div>
+                <p>Carregando catálogo...</p>
+            </div>
+
+            <div class="loja-empty" id="lojaEmpty" style="display:none">
+                <div class="empty-icon"><svg class="icon"><use href="#i-phone"/></svg></div>
+                <h3>Nenhum celular encontrado</h3>
+                <p id="lojaEmptyMsg">Estamos preparando ofertas especiais para você. Volte em breve.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Produto -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-product">
+            <button class="modal-close" onclick="closeProduct()">&times;</button>
+            <div class="modal-product-grid">
+                <div class="modal-product-left">
+                    <div class="modal-product-image">
+                        <svg class="phone-illu"><use href="#i-phone-illu"/></svg>
+                    </div>
+                    <div class="modal-product-gallery">
+                        <div class="gallery-dot active"></div>
+                        <div class="gallery-dot"></div>
+                        <div class="gallery-dot"></div>
+                    </div>
+                </div>
+                <div class="modal-product-right">
+                    <span class="modal-brand" id="modalBrand">—</span>
+                    <h2 class="modal-name" id="modalName">—</h2>
+                    <p class="modal-desc" id="modalDesc">—</p>
+
+                    <div class="modal-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Armazenamento</span>
+                            <span class="spec-value" id="modalStorage">—</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Memória RAM</span>
+                            <span class="spec-value" id="modalRam">—</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Tela</span>
+                            <span class="spec-value" id="modalScreen">—</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Câmera</span>
+                            <span class="spec-value" id="modalCamera">—</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Bateria</span>
+                            <span class="spec-value" id="modalBattery">—</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Processador</span>
+                            <span class="spec-value" id="modalChip">—</span>
+                        </div>
+                    </div>
+
+                    <div class="modal-colors">
+                        <span class="spec-label">Cores disponíveis</span>
+                        <p id="modalColors">—</p>
+                    </div>
+
+                    <div class="modal-pricing">
+                        <span class="modal-old-price" id="modalOldPrice"></span>
+                        <span class="modal-current-price" id="modalPrice">R$ 0</span>
+                        <span class="modal-installment" id="modalInstallment">ou 12x de R$ 0</span>
+                    </div>
+
+                    <button class="btn btn-primary btn-lg btn-full" onclick="openCheckout()">
+                        Comprar Agora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Checkout -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-checkout">
+            <button class="modal-close" onclick="closeCheckout()">&times;</button>
+            <div class="checkout-grid">
+                <div class="checkout-left">
+                    <h2 class="checkout-title">Finalizar Compra</h2>
+
+                    <div class="checkout-product-summary">
+                        <div class="checkout-product-icon">
+                            <svg class="icon"><use href="#i-phone"/></svg>
+                        </div>
+                        <div>
+                            <strong id="checkoutProductName">—</strong>
+                            <span id="checkoutProductSpecs">—</span>
+                        </div>
+                        <span class="checkout-product-price" id="checkoutProductPrice">R$ 0</span>
+                    </div>
+
+                    <form class="checkout-form" id="checkoutForm" onsubmit="submitCheckout(event)">
+                        <h3>Dados Pessoais</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nome Completo *</label>
+                                <input type="text" id="checkName" placeholder="Seu nome completo" required>
+                            </div>
+                        </div>
+                        <div class="form-row form-row-2">
+                            <div class="form-group">
+                                <label>CPF *</label>
+                                <input type="text" id="checkCpf" placeholder="000.000.000-00" required maxlength="14">
+                            </div>
+                            <div class="form-group">
+                                <label>Telefone (WhatsApp) *</label>
+                                <input type="tel" id="checkPhone" placeholder="(00) 00000-0000" required maxlength="15">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>E-mail</label>
+                                <input type="email" id="checkEmail" placeholder="seu@email.com">
+                            </div>
+                        </div>
+
+                        <h3>Endereço de Entrega</h3>
+                        <div class="form-row form-row-2">
+                            <div class="form-group">
+                                <label>CEP *</label>
+                                <input type="text" id="checkCep" placeholder="00000-000" required maxlength="9">
+                            </div>
+                            <div class="form-group">
+                                <label>Cidade</label>
+                                <input type="text" id="checkCity" value="São Francisco" placeholder="Cidade">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Endereço *</label>
+                                <input type="text" id="checkAddress" placeholder="Rua, número, bairro" required>
+                            </div>
+                        </div>
+
+                        <h3>Forma de Pagamento</h3>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="pix" checked>
+                                <div class="payment-card">
+                                    <span class="payment-icon"><svg class="icon"><use href="#i-qr"/></svg></span>
+                                    <span>PIX</span>
+                                    <small>5% de desconto</small>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cartao">
+                                <div class="payment-card">
+                                    <span class="payment-icon"><svg class="icon"><use href="#i-card"/></svg></span>
+                                    <span>Cartão</span>
+                                    <small>até 12x</small>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="boleto">
+                                <div class="payment-card">
+                                    <span class="payment-icon"><svg class="icon"><use href="#i-doc"/></svg></span>
+                                    <span>Boleto</span>
+                                    <small>3% de desconto</small>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="checkout-total">
+                            <div class="total-row">
+                                <span>Subtotal</span>
+                                <span id="checkSubtotal">R$ 0</span>
+                            </div>
+                            <div class="total-row discount-row" id="discountRow">
+                                <span>Desconto</span>
+                                <span id="checkDiscount">- R$ 0</span>
+                            </div>
+                            <div class="total-row total-final">
+                                <span>Total</span>
+                                <span id="checkTotal">R$ 0</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg btn-full btn-checkout">
+                            Confirmar Pedido via WhatsApp
+                        </button>
+                        <p class="checkout-note">Ao confirmar, você será redirecionado para o WhatsApp para finalizar o pedido.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sobre -->
+    <section class="section about" id="sobre">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content" data-animate="fade-right">
+                    <span class="section-badge">Sobre Nós</span>
+                    <h2 class="section-title">Por que escolher a <span class="text-gradient">JR Imports</span>?</h2>
+                    <p class="about-text">Somos uma importadora especializada em smartphones em São Francisco - MG. Desde 2019 nossa missão é oferecer eletrônicos originais, com preços justos e atendimento excepcional do início ao fim.</p>
+                    <ul class="about-list">
+                        <li data-animate="fade-up" data-delay="100">
+                            <span class="check-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+                            <span>Celulares originais, lacrados e com nota fiscal</span>
+                        </li>
+                        <li data-animate="fade-up" data-delay="200">
+                            <span class="check-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+                            <span>Atendimento personalizado e sem enrolação</span>
+                        </li>
+                        <li data-animate="fade-up" data-delay="300">
+                            <span class="check-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+                            <span>Melhores preços e condições de pagamento</span>
+                        </li>
+                        <li data-animate="fade-up" data-delay="400">
+                            <span class="check-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+                            <span>Parcelamento em até 12x no cartão</span>
+                        </li>
+                        <li data-animate="fade-up" data-delay="500">
+                            <span class="check-icon"><svg class="icon"><use href="#i-check"/></svg></span>
+                            <span>Suporte pós-venda completo</span>
+                        </li>
+                    </ul>
+                    <a href="#contato" class="btn btn-primary btn-lg">Entre em Contato</a>
+                </div>
+                <div class="about-image" data-animate="fade-left">
+                    <div class="about-seal-wrap">
+                        <img src="logos/jr-seal-red.svg" alt="Selo JR Imports - Eletrônicos Originais Desde 2019" class="about-seal">
+                        <div class="about-seal-info">
+                            <strong>Eletrônicos Originais</strong>
+                            <span>São Francisco - MG · Desde 2019</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">Depoimentos</span>
+                <h2 class="section-title">O Que Nossos <span class="text-gradient">Clientes</span> Dizem</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+                    <div class="testimonial-stars">
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Comprei meu iPhone na JR Celulares e foi a melhor experiência. Preço justo, produto original e atendimento nota 10."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <strong>Maria Silva</strong>
+                            <span>São Francisco - MG</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+                    <div class="testimonial-stars">
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Comprei um Samsung pelo site e chegou rapidinho, original e lacrado. Recomendo demais."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div>
+                            <strong>João Santos</strong>
+                            <span>São Francisco - MG</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card" data-animate="fade-up" data-delay="300">
+                    <div class="testimonial-stars">
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                        <svg class="icon"><use href="#i-star"/></svg>
+                    </div>
+                    <p class="testimonial-text">"Melhor loja de celulares da região. Preço justo, parcelamento e atendimento excelente."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div>
+                            <strong>Ana Oliveira</strong>
+                            <span>São Francisco - MG</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contact" id="contato">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-badge">Contato</span>
+                <h2 class="section-title">Fale com a <span class="text-gradient">JR Imports</span></h2>
+                <p class="section-description">Entre em contato por qualquer um dos canais abaixo.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="https://wa.me/5500000000000" class="contact-card" target="_blank" data-animate="fade-up" data-delay="100">
+                        <div class="contact-icon whatsapp-bg">
+                            <svg class="icon"><use href="#i-whatsapp"/></svg>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>(00) 00000-0000</p>
+                    </a>
+                    <a href="tel:+5500000000000" class="contact-card" data-animate="fade-up" data-delay="200">
+                        <div class="contact-icon phone-bg">
+                            <svg class="icon"><use href="#i-tel"/></svg>
+                        </div>
+                        <h3>Telefone</h3>
+                        <p>(00) 00000-0000</p>
+                    </a>
+                    <a href="https://www.instagram.com/jrcelulares" class="contact-card" target="_blank" data-animate="fade-up" data-delay="300">
+                        <div class="contact-icon instagram-bg">
+                            <svg class="icon"><use href="#i-instagram"/></svg>
+                        </div>
+                        <h3>Instagram</h3>
+                        <p>@jrcelulares</p>
+                    </a>
+                    <div class="contact-card" data-animate="fade-up" data-delay="400">
+                        <div class="contact-icon location-bg">
+                            <svg class="icon"><use href="#i-pin"/></svg>
+                        </div>
+                        <h3>Endereço</h3>
+                        <p>São Francisco - MG</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-animate="fade-up" data-delay="200">
+                    <form class="contact-form" id="contactForm" onsubmit="submitContact(event)">
+                        <h3>Envie uma Mensagem</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Seu telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Sua mensagem..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="logos/jr-wordmark-white.svg" alt="JR Imports" class="logo-img">
+                    </a>
+                    <p>Importadora especializada em smartphones originais em São Francisco - MG. Eletrônicos com nota fiscal e garantia desde 2019.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <a href="#inicio">Início</a>
+                    <a href="#categorias">Categorias</a>
+                    <a href="#loja">Loja</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Marcas</h4>
+                    <a href="#loja">Apple</a>
+                    <a href="#loja">Samsung</a>
+                    <a href="#loja">Motorola</a>
+                    <a href="#loja">Xiaomi</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Horário</h4>
+                    <p>Seg a Sex: 9h às 18h</p>
+                    <p>Sábado: 9h às 13h</p>
+                    <p>Domingo: Fechado</p>
+                    <p class="footer-location">
+                        <svg class="icon icon-sm"><use href="#i-pin"/></svg>
+                        <strong>São Francisco - MG</strong>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 JR Imports - São Francisco, MG. Todos os direitos reservados.</p>
+                <a href="admin.html" class="admin-link" title="Área administrativa">Admin</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5500000000000" class="whatsapp-float" target="_blank" aria-label="Chamar no WhatsApp">
+        <svg class="icon"><use href="#i-whatsapp"/></svg>
+    </a>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

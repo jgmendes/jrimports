@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" width="1400" height="400">
+  <rect x="0" y="0" width="700" height="200" fill="#0A0A0A"></rect>
+  <text x="20" y="155" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-weight="700" font-size="180" letter-spacing="-7" fill="#FFFFFF">JR</text>
+  <rect x="252" y="40" width="8" height="110" fill="#E10600"></rect>
+  <text x="280" y="135" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-weight="400" font-size="74" letter-spacing="22" fill="#FFFFFF">IMPORTS</text>
+</svg>

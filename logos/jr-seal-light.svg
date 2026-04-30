@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="800" height="800">
+  <circle cx="100" cy="100" r="98" fill="none" stroke="#0A0A0A" stroke-width="1.5"></circle>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#0A0A0A" stroke-width="0.75"></circle>
+  <text x="100" y="108" text-anchor="middle" font-family="Space Grotesk, Helvetica, Arial, sans-serif" font-weight="700" font-size="48" fill="#0A0A0A" letter-spacing="-2">JR</text>
+  <rect x="84" y="118" width="32" height="2" fill="#E10600"></rect>
+  <defs>
+    <path id="top-arc" d="M 30 100 A 70 70 0 0 1 170 100"></path>
+    <path id="bot-arc" d="M 35 105 A 65 65 0 0 0 165 105"></path>
+  </defs>
+  <text font-family="JetBrains Mono, Courier, monospace" font-size="9" fill="#0A0A0A" letter-spacing="3">
+    <textPath href="#top-arc" startOffset="50%" text-anchor="middle">IMPORTS · SINCE 2019</textPath>
+  </text>
+  <text font-family="JetBrains Mono, Courier, monospace" font-size="8" fill="#0A0A0A" letter-spacing="4">
+    <textPath href="#bot-arc" startOffset="50%" text-anchor="middle">ELETRÔNICOS · ORIGINAIS</textPath>
+  </text>
+  <line x1="100" y1="2" x2="100" y2="10" stroke="#E10600" stroke-width="2"></line>
+  <line x1="100" y1="2" x2="100" y2="10" transform="rotate(90 100 100)" stroke="#E10600" stroke-width="2"></line>
+  <line x1="100" y1="2" x2="100" y2="10" transform="rotate(180 100 100)" stroke="#E10600" stroke-width="2"></line>
+  <line x1="100" y1="2" x2="100" y2="10" transform="rotate(270 100 100)" stroke="#E10600" stroke-width="2"></line>
+</svg>
